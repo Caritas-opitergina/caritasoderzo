@@ -22,6 +22,7 @@ sitemap: false
 - [Servizi]({{ "/servizi.html" | absolute_url }}): Centro di Ascolto, servizio indumenti, farmaci da banco, distribuzione alimentare, Abitare Solidale
 - [Contatti]({{ "/contatti.html" | absolute_url }}): sedi, orari di apertura, recapiti dei servizi e canali
 - [Borse di studio]({{ "/borse-di-studio.html" | absolute_url }}): borse di studio “Caterina De Luca” per studenti delle superiori residenti a Oderzo
+- [Domande frequenti]({{ "/faq.html" | absolute_url }}): appuntamenti al Centro di Ascolto, dove portare vestiti usati, cassonetti gialli per gli indumenti (non gestiti da Caritas opitergina), mobili, alimenti, donazioni, volontariato, comuni serviti
 - [Notizie e approfondimenti]({{ "/notizie.html" | absolute_url }}): comunicati stampa e approfondimenti
 - [Rassegna stampa]({{ "/rassegna-stampa.html" | absolute_url }}): articoli di giornale su Caritas opitergina
 - [Video]({{ "/video.html" | absolute_url }}): servizi televisivi e video sul nostro lavoro

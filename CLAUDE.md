@@ -27,9 +27,9 @@ Il nome si scrive sempre **"Caritas opitergina"**, con la "o" minuscola.
 
 ## Struttura
 
-- Pagine: `index.html`, `servizi.html`, `contatti.html`, `notizie.html`, `borse-di-studio.html`, `storia.html`, `video.html`, `rassegna-stampa.html`, `privacy.html`.
+- Pagine: `index.html`, `servizi.html`, `contatti.html`, `notizie.html`, `borse-di-studio.html`, `storia.html`, `video.html`, `rassegna-stampa.html`, `faq.html`, `privacy.html`.
 - `_layouts/default.html` (header, menu, footer), `post.html` (articoli).
-- `_data/`: `menu.yml`, `video.yml`, `rassegna.yml`, `mesi.yml` + i file automatici sopra.
+- `_data/`: `menu.yml`, `video.yml`, `rassegna.yml`, `mesi.yml`, `faq.yml` (domande frequenti: i testi si cambiano solo lì, valgono anche per i dati strutturati) + i file automatici sopra.
 - Notizie in `_posts/AAAA-MM-GG-titolo.html`, con front matter `title`, `tipo` (es. "Comunicato stampa"), `description`, `sommario`. Se `title` + " | Caritas opitergina" supera 70 caratteri, aggiungi `titolo_seo` (max 49 caratteri): cambia solo il `<title>` della pagina, il titolo visibile resta intatto. URL: `/notizie/AAAA-MM-GG-titolo.html`.
 - Sitemap, feed e meta SEO sono generati dai plugin Jekyll (`jekyll-sitemap`, `jekyll-feed`, `jekyll-seo-tag`).
 - `llms.txt` (root): file per i motori di IA, processato da Jekyll. L’elenco delle notizie si aggiorna da solo; pagine principali e dati fissi (email, sedi, Donorbox, servizi) sono scritti a mano.
