@@ -706,3 +706,7 @@ footer.site .social-icone-footer a:focus-visible svg { fill: var(--ochre); }
   .hero-grid { display: block; }
   .hero-logo { display: none; }
 }
+
+/* Articoli: titoletti interni e note di fonte */
+.cs-article .cs-body h2 { font-size: 1.3rem; margin: 1.6em 0 0.6em; }
+.cs-article .cs-body p.cs-fonte { font-family: 'Public Sans', -apple-system, sans-serif; font-size: 0.92rem; color: var(--ink-soft); }
