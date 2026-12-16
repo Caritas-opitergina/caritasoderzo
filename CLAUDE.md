@@ -56,7 +56,7 @@ Il nome si scrive sempre **"Caritas opitergina"**, con la "o" minuscola.
 
 ## Privacy e servizi esterni
 
-- Il sito è **senza cookie e senza banner**: va mantenuto così.
+- Il sito è **senza cookie e senza banner**: va mantenuto così. Il pixel Metricool è stato tolto a dicembre 2026 perché avrebbe richiesto il consenso: non rimetterlo. Le statistiche del sito arrivano da GoatCounter e vengono copiate ogni notte nel Foglio Google "Statistiche sito".
 - **Nessun nuovo script, font, embed o servizio esterno** senza approvazione esplicita, e in quel caso va aggiornato `privacy.html`.
-- Oggi i servizi esterni sono: GoatCounter (statistiche senza cookie), pixel Metricool, link a Donorbox, YouTube solo dopo clic, widget Almanacco CEI in home caricato solo su schermi larghi.
+- Oggi i servizi esterni sono: GoatCounter (statistiche senza cookie), link a Donorbox, YouTube solo dopo clic, widget Almanacco CEI in home caricato solo su schermi larghi.
 - **Ogni modifica a `privacy.html` va validata dal CdA** prima di essere pubblicata: preparala, mostrala, non pubblicarla di tua iniziativa.
